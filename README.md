@@ -193,13 +193,3 @@ NeuroDecode/
 * Clinical Decision Support Integration
 
 ---
-
-## License
-
-This project is released under the MIT License.
-
----
-
-## Author
-
-Developed as a Deep Learning project for EEG Signal Classification and Brain Activity Analysis using CNN and Transformer Networks.
